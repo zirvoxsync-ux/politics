@@ -1,4 +1,4 @@
-name: Deploy Nirnay website
+name: Deploy Nirnayak website
 on:
   push:
     branches: [main]
@@ -20,8 +20,8 @@ jobs:
       - name: Get the website file
         run: |
           mkdir -p site
-          curl -fsSL "https://drive.usercontent.google.com/download?id=1NJzxU3tZZcejpftSQG-nuu-KDXaFVP4j&export=download&confirm=t" -o site/index.html
-          grep -q "Nirnay" site/index.html
+          curl -fsSL "https://drive.usercontent.google.com/download?id=1pa_OgOmC8dWX0s5j6ENQvZoS_qnr_gOc&export=download&confirm=t" -o site/index.html
+          grep -q "Nirnayak" site/index.html
           cp site/index.html site/404.html
           touch site/.nojekyll
       - uses: actions/configure-pages@v5
