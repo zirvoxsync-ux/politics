@@ -20,9 +20,12 @@ jobs:
       - name: Get the website file
         run: |
           mkdir -p site
-          curl -fsSL "https://drive.usercontent.google.com/download?id=1S6hmU86CXrPSmIpS2KpGclGY2SnOUYpS&export=download&confirm=t" -o site/index.html
+          curl -fsSL "https://drive.usercontent.google.com/download?id=1knBmYQsu9yrd1na5lklnhp84On_ebUjL&export=download&confirm=t" -o site/index.html
           grep -q "Nirnayak" site/index.html
           cp site/index.html site/404.html
+          mkdir -p site/digital
+          curl -fsSL "https://drive.usercontent.google.com/download?id=1V_gNgPg6myEq7rJbq12XaWmioxf0b7xf&export=download&confirm=t" -o site/digital/index.html
+          grep -q "Nirnayak Digital" site/digital/index.html
           touch site/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
