@@ -20,13 +20,17 @@ jobs:
       - name: Get the website file
         run: |
           mkdir -p site
-          curl -fsSL "https://drive.usercontent.google.com/download?id=1zKBGFGMwCtlzerZYpgcV_VBaWNwDv0B9&export=download&confirm=t" -o site/index.html
+          curl -fsSL "https://drive.usercontent.google.com/download?id=1l4I1r_D5SQRvUGnGrrlt43fXK4rMurwl&export=download&confirm=t" -o site/index.html
           grep -q "Nirnayak" site/index.html
-          cp site/index.html site/404.html
           mkdir -p site/digital
           curl -fsSL "https://drive.usercontent.google.com/download?id=1EF7Vkh5zXVHyBhfuV3XTJAm4hKrRRqqo&export=download&confirm=t" -o site/digital/index.html
           grep -q "Nirnayak Digital" site/digital/index.html
           touch site/.nojekyll
+      - name: Add SEO files (robots.txt, sitemap.xml, 404 page, preview image, icons, llms.txt)
+        run: |
+          curl -fsSL "https://drive.usercontent.google.com/download?id=1qCLcXF3vOSZLw9uR7lwd0adwDKc6fXyp&export=download&confirm=t" -o seo-pack.zip
+          unzip -o seo-pack.zip -d site
+          test -f site/robots.txt && test -f site/sitemap.xml && test -f site/404.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
