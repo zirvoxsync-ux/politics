@@ -20,7 +20,7 @@ jobs:
       - name: Get the website file
         run: |
           mkdir -p site
-          curl -fsSL "https://drive.usercontent.google.com/download?id=1eKeK0PhfH-EgqfnFStt33FcJFwQuKHVT&export=download&confirm=t" -o site/index.html
+          curl -fsSL "https://drive.usercontent.google.com/download?id=1S6hmU86CXrPSmIpS2KpGclGY2SnOUYpS&export=download&confirm=t" -o site/index.html
           grep -q "Nirnayak" site/index.html
           cp site/index.html site/404.html
           touch site/.nojekyll
