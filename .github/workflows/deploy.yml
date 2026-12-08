@@ -20,7 +20,7 @@ jobs:
       - name: Get the website file
         run: |
           mkdir -p site
-          curl -fsSL "https://drive.usercontent.google.com/download?id=1AniI_bCMbpOqGtO0PBfrrlF_ehF8UYFo&export=download&confirm=t" -o site/index.html
+          curl -fsSL "https://drive.usercontent.google.com/download?id=1R6QdvsEvkOaqqKsVA28pUrB-PEuHWObS&export=download&confirm=t" -o site/index.html
           grep -q "Nirnayak" site/index.html
           mkdir -p site/digital
           curl -fsSL "https://drive.usercontent.google.com/download?id=1F6mIUinhkAphGYCDYVfab0YOsW2Jjf37&export=download&confirm=t" -o site/digital/index.html
@@ -28,7 +28,7 @@ jobs:
           touch site/.nojekyll
       - name: Add SEO files (robots.txt, sitemap.xml, 404 page, preview image, icons, llms.txt)
         run: |
-          curl -fsSL "https://drive.usercontent.google.com/download?id=10N4G1_Vr5Toxpn5CT9ukKTYj75xrD9-K&export=download&confirm=t" -o seo-pack.zip
+          curl -fsSL "https://drive.usercontent.google.com/download?id=1pB1foDZT0RU0I4r8OAfai5RnOKjarW7p&export=download&confirm=t" -o seo-pack.zip
           unzip -o seo-pack.zip -d site
           test -f site/robots.txt && test -f site/sitemap.xml && test -f site/404.html && test -f site/privacy/index.html && test -f site/img/shubh-patel.webp
       - uses: actions/configure-pages@v5
