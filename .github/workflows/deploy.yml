@@ -23,7 +23,7 @@ jobs:
           curl -fsSL "https://drive.usercontent.google.com/download?id=1fGcxUnycc7V3ACoHEFe1E9nzsFMtw5VZ&export=download&confirm=t" -o site/index.html
           grep -q "Nirnayak" site/index.html
           mkdir -p site/digital
-          curl -fsSL "https://drive.usercontent.google.com/download?id=1LmQ6sv_d-BpCQu4AsTFxxCcOQSsTFt21&export=download&confirm=t" -o site/digital/index.html
+          curl -fsSL "https://drive.usercontent.google.com/download?id=1uVatrWJUa_gFhJC70-ualqSZNO1MwJHn&export=download&confirm=t" -o site/digital/index.html
           grep -q "Nirnayak Digital" site/digital/index.html
           touch site/.nojekyll
       - name: Add SEO files (robots.txt, sitemap.xml, 404 page, preview image, icons, llms.txt)
