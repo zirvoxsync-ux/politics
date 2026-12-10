@@ -20,10 +20,10 @@ jobs:
       - name: Get the website file
         run: |
           mkdir -p site
-          curl -fsSL "https://drive.usercontent.google.com/download?id=1fGcxUnycc7V3ACoHEFe1E9nzsFMtw5VZ&export=download&confirm=t" -o site/index.html
+          curl -fsSL "https://drive.usercontent.google.com/download?id=1hvRIWrnJlhENxvRyJ1UaS7t28F141Jdu&export=download&confirm=t" -o site/index.html
           grep -q "Nirnayak" site/index.html
           mkdir -p site/digital
-          curl -fsSL "https://drive.usercontent.google.com/download?id=1uVatrWJUa_gFhJC70-ualqSZNO1MwJHn&export=download&confirm=t" -o site/digital/index.html
+          curl -fsSL "https://drive.usercontent.google.com/download?id=1UZHIsW6mXkw5O36-jb2mFO9IAPMOOYCG&export=download&confirm=t" -o site/digital/index.html
           grep -q "Nirnayak Digital" site/digital/index.html
           touch site/.nojekyll
       - name: Add SEO files (robots.txt, sitemap.xml, 404 page, preview image, icons, llms.txt)
